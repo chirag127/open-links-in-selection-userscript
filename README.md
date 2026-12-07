@@ -32,6 +32,22 @@ The confirm-threshold is hardcoded at 5 in the source. Edit `CONFIRM_THRESHOLD` 
 - **Textareas / contenteditable**: anchors don't exist inside `<textarea>`, so only the plain-text URL regex runs in that case.
 - **iframes**: the script runs in the top window. Selections inside a cross-origin iframe are invisible to it.
 
-## Install
+## Install badge
 
 [![Install](https://img.shields.io/badge/install-userscript-blue)](https://raw.githubusercontent.com/chirag127/open-links-in-selection-userscript/main/open-links-in-selection.user.js)
+
+## Test
+
+There is no test suite and no build step. A cheap syntax check:
+
+```sh
+node --check open-links-in-selection.user.js
+```
+
+No output means the file parses.
+
+## Project layout
+
+- `open-links-in-selection.user.js`: the whole userscript (metadata block plus code).
+- `okf/`: durable knowledge bundle (architecture, commands, decisions).
+- `LICENSE`: MIT.
